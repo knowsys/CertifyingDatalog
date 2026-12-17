@@ -1,7 +1,6 @@
 module
 
 public import Mathlib.Data.Nat.Notation
-import Mathlib.Data.Finset.Attr
 import Mathlib.Data.Subtype
 
 public section

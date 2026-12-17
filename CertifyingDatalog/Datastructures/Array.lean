@@ -1,6 +1,5 @@
 module
 
-import Mathlib.Data.Finset.Attr
 import Mathlib.Order.RelClasses
 
 public section
